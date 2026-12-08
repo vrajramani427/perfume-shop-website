@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Luxury Perfume Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Luxury Perfume Shop</h1>
+        <nav>
+            <a href="home.html" class="active-nav">Home</a>
+            <a href="Perfumes.html">Perfumes</a>
+            <a href="Division.html">Division</a>
+            <a href="Gallery.html">Gallery</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+            <a href="Account.html">Account</a>
+            <a href="Login.html">Login</a>
+            <a href="Register.html">Register</a>
+            <a href="Cart.html" class="cart-link">Cart <span class="cart-count" id="cart-count">0</span></a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="standalone-page home-hero">
+            <div class="hero-inner">
+                <div class="eyebrow">New Arrivals · Limited Edition</div>
+                <h2>Luxury Fragrances Collection</h2>
+                <p>Discover premium fragrances that turn every moment into a lasting memory.</p>
+                <div class="hero-actions">
+                    <a href="Perfumes.html" class="page-button">Explore Perfumes</a>
+                    <a href="Gallery.html" class="page-button btn-secondary">View Gallery</a>
+                </div>
+            </div>
+            <a class="scroll-cue" href="#collections" aria-label="Scroll to collections">⌄</a>
+        </section>
+
+        <section class="home-features" aria-label="Shop benefits">
+            <article><span>01</span><div><h3>Authentic Luxury</h3><p>Carefully selected premium fragrances.</p></div></article>
+            <article><span>02</span><div><h3>Long Lasting</h3><p>Elegant scents that stay with you.</p></div></article>
+            <article><span>03</span><div><h3>Secure Shopping</h3><p>A simple and safe shopping experience.</p></div></article>
+        </section>
+
+        <section class="home-section" id="collections">
+            <div class="section-heading">
+                <span class="eyebrow">Signature Collections</span>
+                <h2>Find Your Perfect Scent</h2>
+            </div>
+
+            <div class="collection-grid">
+                <a class="collection-card" href="Perfumes.html">
+                    <img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=85" alt="Women's fragrance collection">
+                    <div><span>For Her</span><h3>Women's Collection</h3><small>Explore 12 fragrances →</small></div>
+                </a>
+                <a class="collection-card" href="Perfumes.html">
+                    <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=900&q=85" alt="Men's fragrance collection">
+                    <div><span>For Him</span><h3>Men's Collection</h3><small>Explore 10 fragrances →</small></div>
+                </a>
+                <a class="collection-card" href="Gallery.html">
+                    <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=900&q=85" alt="Luxury perfume collection">
+                    <div><span>Premium</span><h3>Luxury Selection</h3><small>Discover exclusives →</small></div>
+                </a>
+            </div>
+        </section>
+
+        <section class="home-section featured-section">
+            <div class="section-heading">
+                <span class="eyebrow">Bestsellers</span>
+                <h2>Most Loved Fragrances</h2>
+            </div>
+
+            <div class="featured-grid">
+                <article><img src="https://www.adilqadri.com/cdn/shop/files/EMP04227.jpg?v=1728822454&width=800" alt="Adil Qadri"><div><h3>Adil Qadri</h3><p>Premium Fragrance</p><strong>₹1,999</strong><button type="button" onclick="buy('Adil Qadri')">Add to Cart</button></div></article>
+                <article><img src="https://bellavitaorganic.com/cdn/shop/files/Fresh_100_ml.jpg?v=1728034537&width=800" alt="Bellavita Fresh"><div><h3>Bellavita Fresh</h3><p>Luxury Fragrance</p><strong>₹2,349</strong><button type="button" onclick="buy('Bellavita Fresh')">Add to Cart</button></div></article>
+                <article><img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=700&q=85" alt="Blue Chanel"><div><h3>Blue Chanel</h3><p>Floral Fragrance</p><strong>₹1,799</strong><button type="button" onclick="buy('BLUE CHANEL')">Add to Cart</button></div></article>
+            </div>
+        </section>
+
+        <section class="home-story">
+            <div>
+                <span class="eyebrow">The Art of Perfume</span>
+                <h2>More Than a Fragrance</h2>
+                <p>Every bottle tells a story. Explore a world of fresh citrus, romantic flowers, warm woods and unforgettable luxury.</p>
+                <a href="About.html" class="page-button">Discover Our Story</a>
+            </div>
+        </section>
+
+        <section class="newsletter-section">
+            <div><span class="eyebrow">Private Offers</span><h2>Join the Fragrance List</h2><p>Receive new arrivals and exclusive offers by email.</p></div>
+            <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                <input type="email" id="newsletter-email" placeholder="Enter your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div><h3>Luxury Perfume Shop</h3><p>Premium fragrances for elegant moments.</p></div>
+            <div><h3>Quick Links</h3><a href="home.html">Home</a><a href="Perfumes.html">Perfumes</a><a href="Division.html">Division</a><a href="Gallery.html">Gallery</a><a href="Contact.html">Contact</a></div>
+            <div><h3>Contact</h3><p>Rajkot, Gujarat, India</p><p>+91 98765 43210</p><p>luxurystore@gmail.com</p></div>
+        </div>
+        <div class="copyright">© 2026 Luxury Perfume Shop — All Rights Reserved.</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

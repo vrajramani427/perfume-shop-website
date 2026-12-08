@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Account | Luxury Perfume Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Luxury Perfume Shop</h1>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="Perfumes.html">Perfumes</a>
+            <a href="Division.html">Division</a>
+            <a href="Gallery.html">Gallery</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+            <a href="Account.html" class="active-nav">Account</a>
+            <a href="Login.html">Login</a>
+            <a href="Register.html">Register</a>
+            <a href="Cart.html" class="cart-link">Cart <span class="cart-count" id="cart-count">0</span></a>
+        </nav>
+    </header>
+
+    <main class="account-main">
+        <section class="account-section" id="account-status">
+            <span class="eyebrow">Your Fragrance Journey</span>
+            <h1>My Account</h1>
+            <div class="account-panel account-guest">
+                <h2>Welcome to your account</h2>
+                <p>Sign in to continue or create an account to get started.</p>
+                <div class="account-actions">
+                    <a class="page-button" href="Login.html">Sign In</a>
+                    <a class="page-button btn-secondary" href="Register.html">Create Account</a>
+                </div>
+            </div>
+            <div class="account-panel account-signed-in" hidden>
+                <h2>Welcome back</h2>
+                <p>You are signed in as <strong class="account-email"></strong>.</p>
+                <div class="account-actions">
+                    <a class="page-button" href="Perfumes.html">Explore Perfumes</a>
+                    <button class="account-logout" type="button">Sign Out</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div><h3>Luxury Perfume Shop</h3><p>Premium fragrances for elegant moments.</p></div>
+            <div><h3>Quick Links</h3><a href="home.html">Home</a><a href="Perfumes.html">Perfumes</a><a href="Division.html">Division</a><a href="Gallery.html">Gallery</a></div>
+            <div><h3>Contact</h3><p>Rajkot, Gujarat, India</p><p>+91 98765 43210</p><p>luxurystore@gmail.com</p></div>
+        </div>
+        <div class="copyright">© 2026 Luxury Perfume Shop — All Rights Reserved.</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

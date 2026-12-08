@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Luxury Perfume Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Luxury Perfume Shop</h1>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="Perfumes.html">Perfumes</a>
+            <a href="Division.html">Division</a>
+            <a href="Gallery.html">Gallery</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html" class="active-nav">Contact</a>
+            <a href="Account.html">Account</a>
+            <a href="Login.html">Login</a>
+            <a href="Register.html">Register</a>
+            <a href="Cart.html" class="cart-link">Cart <span class="cart-count" id="cart-count">0</span></a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-hero">
+            <div>
+                <span class="eyebrow">We Are Here To Help</span>
+                <h1>Let's Start a Conversation</h1>
+                <p>Questions about a fragrance, collection or order? Our team is ready to assist you.</p>
+            </div>
+        </section>
+
+        <section class="contact-page-section">
+            <div class="contact-layout">
+                <aside class="contact-details">
+                    <span class="eyebrow">Get in Touch</span>
+                    <h2>Contact Information</h2>
+                    <p>Visit our store or connect with us using the details below.</p>
+
+                    <div class="contact-info-list">
+                        <div class="contact-info-item"><span>01</span><div><h3>Phone</h3><a href="tel:+919876543210">+91 98765 43210</a></div></div>
+                        <div class="contact-info-item"><span>02</span><div><h3>Email</h3><a href="mailto:luxurystore@gmail.com">luxurystore@gmail.com</a></div></div>
+                        <div class="contact-info-item"><span>03</span><div><h3>Address</h3><p>Rajkot, Gujarat, India</p></div></div>
+                        <div class="contact-info-item"><span>04</span><div><h3>Store Hours</h3><p>Mon–Sat: 10:00 AM–8:00 PM</p></div></div>
+                    </div>
+                </aside>
+
+                <div class="contact" id="contact">
+                    <h2>Send a Message</h2>
+                    <p class="contact-intro">Complete the form and we will respond as soon as possible.</p>
+
+                    <form class="contact-form" id="contact-form" onsubmit="contactMessage(event)">
+                        <div class="form-grid">
+                            <label><span>Your Name</span><input type="text" id="contact-name" placeholder="Full name" required></label>
+                            <label><span>Email Address</span><input type="email" id="contact-email" placeholder="name@example.com" required></label>
+                        </div>
+                        <label><span>Phone Number</span><input type="tel" id="contact-phone" placeholder="+91 98765 43210"></label>
+                        <label><span>Subject</span><select id="contact-subject"><option>Product Enquiry</option><option>Order Support</option><option>Fragrance Recommendation</option><option>General Question</option></select></label>
+                        <label><span>Your Message</span><textarea id="contact-message" placeholder="How can we help you?" minlength="10" required></textarea></label>
+                        <button type="submit" class="auth-submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-map" aria-label="Store location">
+            <div class="map-card">
+                <span class="eyebrow">Visit Us</span>
+                <h2>Luxury Perfume Shop</h2>
+                <p>Rajkot, Gujarat, India</p>
+                <a href="https://maps.google.com/?q=Rajkot,Gujarat,India" target="_blank" rel="noopener" class="page-button">Open in Google Maps</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div><h3>Luxury Perfume Shop</h3><p>Premium fragrances for elegant moments.</p></div>
+            <div><h3>Quick Links</h3><a href="home.html">Home</a><a href="Perfumes.html">Perfumes</a><a href="Division.html">Division</a><a href="Gallery.html">Gallery</a><a href="Contact.html">Contact</a></div>
+            <div><h3>Contact</h3><p>Rajkot, Gujarat, India</p><p>+91 98765 43210</p><p>luxurystore@gmail.com</p></div>
+        </div>
+        <div class="copyright">© 2026 Luxury Perfume Shop — All Rights Reserved.</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

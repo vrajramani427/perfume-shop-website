@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Luxury Perfume Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Luxury Perfume Shop</h1>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="Perfumes.html">Perfumes</a>
+            <a href="Division.html">Division</a>
+            <a href="Gallery.html">Gallery</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+            <a href="Account.html">Account</a>
+            <a href="Login.html" class="active-nav">Login</a>
+            <a href="Register.html">Register</a>
+            <a href="Cart.html" class="cart-link">Cart <span class="cart-count" id="cart-count">0</span></a>
+        </nav>
+    </header>
+
+    <main class="standalone-main login-main">
+        <section class="auth-layout login-layout">
+            <div class="login-visual">
+                <div>
+                    <span class="eyebrow">Welcome Back</span>
+                    <h2>Your Fragrance Journey Awaits</h2>
+                    <p>Sign in to view your collection, saved perfumes and order history.</p>
+                </div>
+            </div>
+
+            <div class="auth-box login-box" id="login">
+                <h1>Customer Login</h1>
+                <p class="auth-subtitle">Enter your account details to continue.</p>
+
+                <form class="auth-form" id="login-form" onsubmit="loginUser(event)">
+                    <label>
+                        <span>Email Address</span>
+                        <input type="email" id="login-email" placeholder="name@example.com" autocomplete="email" required>
+                    </label>
+
+                    <label>
+                        <span>Password</span>
+                        <div class="password-field">
+                            <input type="password" id="login-password" placeholder="Enter your password" minlength="6" autocomplete="current-password" required>
+                            <button type="button" class="password-toggle" onclick="togglePassword('login-password', this)">Show</button>
+                        </div>
+                    </label>
+
+                    <div class="login-options">
+                        <label class="remember-row">
+                            <input type="checkbox" id="remember-login">
+                            <span>Remember me</span>
+                        </label>
+                        <a href="#" onclick="forgotPassword(event)">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit" class="auth-submit">Login to Your Account</button>
+                </form>
+
+                <div class="login-divider"><span>or</span></div>
+
+                <p class="auth-switch">New customer? <a href="Register.html">Create an account</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div><h3>Luxury Perfume Shop</h3><p>Premium fragrances for elegant moments.</p></div>
+            <div><h3>Quick Links</h3><a href="home.html">Home</a><a href="Division.html">Division</a><a href="Contact.html">Contact</a></div>
+            <div><h3>Contact</h3><p>Rajkot, Gujarat, India</p><p>luxurystore@gmail.com</p></div>
+        </div>
+        <div class="copyright">© 2026 Luxury Perfume Shop — All Rights Reserved.</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

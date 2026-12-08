@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Luxury Perfume Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Luxury Perfume Shop</h1>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="Perfumes.html">Perfumes</a>
+            <a href="Division.html">Division</a>
+            <a href="Gallery.html">Gallery</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+            <a href="Account.html">Account</a>
+            <a href="Login.html">Login</a>
+            <a href="Register.html" class="active-nav">Register</a>
+            <a href="Cart.html" class="cart-link">Cart <span class="cart-count" id="cart-count">0</span></a>
+        </nav>
+    </header>
+
+    <main class="standalone-main register-main">
+        <section class="auth-layout">
+            <div class="register-visual">
+                <div>
+                    <span class="eyebrow">Join Our Family</span>
+                    <h2>Discover Your Signature Scent</h2>
+                    <p>Create an account for exclusive collections, faster checkout and personalised recommendations.</p>
+                </div>
+            </div>
+
+            <div class="auth-box register-box" id="registration">
+                <h1>Create Account</h1>
+                <p class="auth-subtitle">Enter your details to join Luxury Perfume Shop.</p>
+
+                <form class="auth-form" id="register-form" onsubmit="registerUser(event)">
+                    <div class="form-grid">
+                        <label>
+                            <span>Full Name</span>
+                            <input type="text" id="register-name" placeholder="Your full name" minlength="2" required>
+                        </label>
+                        <label>
+                            <span>Phone Number</span>
+                            <input type="tel" id="register-phone" placeholder="+91 98765 43210" pattern="[0-9+ ()-]{8,18}" required>
+                        </label>
+                    </div>
+
+                    <label>
+                        <span>Email Address</span>
+                        <input type="email" id="register-email" placeholder="name@example.com" required>
+                    </label>
+
+                    <label>
+                        <span>Password</span>
+                        <div class="password-field">
+                            <input type="password" id="register-password" placeholder="Minimum 6 characters" minlength="6" required>
+                            <button type="button" class="password-toggle" onclick="togglePassword('register-password', this)">Show</button>
+                        </div>
+                    </label>
+
+                    <label>
+                        <span>Confirm Password</span>
+                        <div class="password-field">
+                            <input type="password" id="register-confirm-password" placeholder="Re-enter your password" minlength="6" required>
+                            <button type="button" class="password-toggle" onclick="togglePassword('register-confirm-password', this)">Show</button>
+                        </div>
+                    </label>
+
+                    <label class="terms-row">
+                        <input type="checkbox" id="register-terms" required>
+                        <span>I agree to the Terms &amp; Privacy Policy</span>
+                    </label>
+
+                    <button type="submit" class="auth-submit">Create My Account</button>
+                </form>
+
+                <p class="auth-switch">Already registered? <a href="Login.html">Login here</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div><h3>Luxury Perfume Shop</h3><p>Premium fragrances for elegant moments.</p></div>
+            <div><h3>Quick Links</h3><a href="home.html">Home</a><a href="Division.html">Division</a><a href="Contact.html">Contact</a></div>
+            <div><h3>Contact</h3><p>Rajkot, Gujarat, India</p><p>luxurystore@gmail.com</p></div>
+        </div>
+        <div class="copyright">© 2026 Luxury Perfume Shop — All Rights Reserved.</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfumes | Luxury Perfume Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Luxury Perfume Shop</h1>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="Perfumes.html" class="active-nav">Perfumes</a>
+            <a href="Division.html">Division</a>
+            <a href="Gallery.html">Gallery</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+            <a href="Account.html">Account</a>
+            <a href="Login.html">Login</a>
+            <a href="Register.html">Register</a>
+            <a href="Cart.html" class="cart-link">Cart <span class="cart-count" id="cart-count">0</span></a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="perfumes" class="standalone-page perfumes-page">
+            <h1>Our Perfumes</h1>
+
+            <div class="shop-toolbar">
+                <button type="button" class="filter-btn active" data-filter="all">All</button>
+                <button type="button" class="filter-btn" data-filter="women">Women's</button>
+                <button type="button" class="filter-btn" data-filter="men">Men's</button>
+            </div>
+
+            <div class="products" id="product-list">
+                <article class="card" data-category="women">
+                    <img src="https://www.adilqadri.com/cdn/shop/files/EMP04227.jpg?v=1728822454&width=4240" alt="Adil Qadri Perfume">
+                    <div class="card-body"><h3>Adil Qadri</h3><p>Premium Fragrance</p><p class="price">₹1999</p><button type="button" onclick="buy('Adil Qadri')">Buy Now</button></div>
+                </article>
+                <article class="card" data-category="men">
+                    <img src="https://i.pinimg.com/236x/b3/16/26/b316266e1a0f4222a1d41e746ff3e6f5.jpg" alt="Golden Essence Perfume">
+                    <div class="card-body"><h3>Golden Essence</h3><p>Royal Fragrance</p><p class="price">₹1499</p><button type="button" onclick="buy('Golden Essence')">Buy Now</button></div>
+                </article>
+                <article class="card" data-category="women">
+                    <img src="https://bellavitaorganic.com/cdn/shop/files/Fresh_100_ml.jpg?v=1728034537&width=1000" alt="Bellavita Fresh Perfume">
+                    <div class="card-body"><h3>Bellavita Fresh</h3><p>Luxury Fragrance</p><p class="price">₹2349</p><button type="button" onclick="buy('Bellavita Fresh')">Buy Now</button></div>
+                </article>
+                <article class="card" data-category="men">
+                    <img src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=800&q=80" alt="Blue Chanel Perfume">
+                    <div class="card-body"><h3>Blue Chanel</h3><p>Beautiful Floral Fragrance</p><p class="price">₹1799</p><button type="button" onclick="buy('BLUE CHANEL')">Buy Now</button></div>
+                </article>
+                <article class="card" data-category="women">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-TX3JhEYbk3pCcEYhpVoSV3ZEwlXTAEU6R7SuHXpiucDbA7h2616g7qw&s=10" alt="Velvet Whisper Perfume">
+                    <div class="card-body"><h3>Velvet Whisper</h3><p>Beautiful Floral Fragrance</p><p class="price">₹2499</p><button type="button" onclick="buy('Velvet Whisper')">Buy Now</button></div>
+                </article>
+                <article class="card" data-category="men">
+                    <img src="https://assets.myntassets.com/h_1440,q_75,w_1080/v1/assets/images/2026/JULY/24/8Rwth4WY_86ac09bad1cd4146b308cb2d0014d70a.jpg" alt="Poise Parfum">
+                    <div class="card-body"><h3>Poise Parfum</h3><p>Magic Fragrance</p><p class="price">₹1849</p><button type="button" onclick="buy('Poise Parfum')">Buy Now</button></div>
+                </article>
+                <article class="card" data-category="women">
+                    <img src="https://i.pinimg.com/564x/88/84/3c/88843c86bb4c074082f76bcebcdb7655.jpg" alt="Calvin Klein Perfume">
+                    <div class="card-body"><h3>Calvin Klein</h3><p>Silent Fragrance</p><p class="price">₹2199</p><button type="button" onclick="buy('Calvin Klein')">Buy Now</button></div>
+                </article>
+                <article class="card" data-category="men">
+                    <img src="https://rukminim2.flixcart.com/image/480/640/xif0q/perfume/x/i/a/100-black-edt-premium-long-lasting-perfume-for-men-eau-de-original-imahpeve3zftefjq.jpeg?q=90" alt="The Man Company Perfume">
+                    <div class="card-body"><h3>The Man Company</h3><p>Long-Lasting Fragrance</p><p class="price">₹1399</p><button type="button" onclick="buy('THE MAN COMPANY')">Buy Now</button></div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div><h3>Luxury Perfume Shop</h3><p>Premium fragrances for elegant moments.</p></div>
+            <div><h3>Quick Links</h3><a href="home.html">Home</a><a href="Division.html">Division</a><a href="Gallery.html">Gallery</a><a href="Contact.html">Contact</a></div>
+            <div><h3>Contact</h3><p>Rajkot, Gujarat, India</p><p>+91 98765 43210</p><p>luxurystore@gmail.com</p></div>
+        </div>
+        <div class="copyright">© 2026 Luxury Perfume Shop — All Rights Reserved.</div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
